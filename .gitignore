@@ -1,0 +1,9 @@
+# 原书不入库
+中文解毒.pdf
+*.pdf
+
+# 系统文件
+.DS_Store
+
+# 测试工作区
+elegant-chinese-workspace/
